@@ -6,7 +6,6 @@ class CalTest {
 
     Cal cal = new Cal();
 
-    
     @Test
     void addMe() {
         assertEquals(5, 3, 2);
