@@ -4,7 +4,7 @@ public class Cal {
         return a + b;
     }
 
-    public static int subMe(int a, int b) {
+    public int subMe(int a, int b) {
         return a - b;
     }
 

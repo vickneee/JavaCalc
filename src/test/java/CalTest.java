@@ -8,12 +8,12 @@ class CalTest {
 
     @Test
     void addMe() {
-        assertEquals(5, 3, 2);
+        assertEquals(5, cal.addMe(2, 3));
     }
 
     @Test
     void subMe() {
-        assertEquals(3, Cal.subMe(5, 3));
+        assertEquals(2, cal.subMe(5, 3));
     }
 
     @Test
@@ -23,6 +23,6 @@ class CalTest {
 
     @Test
     void divMe() {
-        assertEquals(6, cal.divMe(12, 6));
+        assertEquals(6, cal.divMe(12, 2));
     }
 }
